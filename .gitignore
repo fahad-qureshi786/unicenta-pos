@@ -20,3 +20,5 @@
 /krpos-experimental/krpos-buildtools/target/
 /krpos-experimental/krpos-jpackage/target/
 /krpos-experimental/unicenta-Izpack/target/
+config.bat
+node_modules
